@@ -1,66 +1,80 @@
+//* Had to clean up  the text -Twas hurting my brain. Errors should be fixed and things minimized for readability.
+
 /*
 Exercise 1: Define an empty array
 */
+
 const foods = [];  
+
 // console.log('Exercise 1 result:', foods);
 
 /*
 Exercise 2: Add strings to the array
 */
+
 foods.push('pizza', 'cheeseburger');
 console.log('Exercise 2 result:', foods);
 
 /*
 Exercise 3: Insert at the beginning
 */
+
 foods.unshift('taco');
 console.log('Exercise 3 result:', foods);
 
 /*
 Exercise 4: Access an array element
 */
+
 const favFood = foods[1];
 console.log('Exercise 4 result:', favFood);
 
 /*
 Exercise 5: Insert an element between two others
 */
+
 foods.splice(2, 0, 'tofu');
 console.log('Exercise 5 result:', foods);
 
 /*
 Exercise 6: Replace elements
 */
+
 foods.splice(1, 1, 'sushi', 'cupcake');
 console.log('Exercise 6 result:', foods);
 
 /*
 Exercise 7: Using the `slice()` method
 */
+
 const yummy = foods.slice(1, 3);
 console.log('Exercise 7 result:', yummy);
 
 /*
 Exercise 8: Finding an index
 */
+
 const soyIdx = foods.indexOf('tofu');
 console.log('Exercise 8 result:', soyIdx);
 
 /*
 Exercise 9: Joining elements
 */
+
 const allFoods = foods.join(' -> ');
 console.log('Exercise 9 result:', allFoods);
 
 /*
 Exercise 10: Check for an element
 */
+
 const hasSoup = foods.includes('soup');
 console.log('Exercise 10 result:', hasSoup);
 
 /*
 Exercise 11: Odd numbers from an array
 */
+
 const nums1 = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 const odds = [];
 for (let i = 0; i < nums1.length; i++) {
@@ -73,6 +87,7 @@ console.log('Exercise 11 result:', odds);
 /*
 Exercise 12: FizzBuzz with arrays
 */
+
 const nums2 = [1, 3, 5, 9, 10, 12, 15, 18, 20, 30];
 const fizz = [];
 const buzz = [];
@@ -93,6 +108,7 @@ console.log('  fizzbuzz:', fizzbuzz);
 /*
 Exercise 13: Retrieve the Last Array
 */
+
 const numArrays = [
   [100, 5, 23],
   [15, 21, 72, 9],
@@ -106,12 +122,14 @@ console.log('Exercise 13 result:', numList);
 /*
 Exercise 14: Accessing within nested arrays
 */
+
 const num = numArrays[2][1]; // 66
 console.log('Exercise 14 result:', num);
 
 /*
 Exercise 15: Nested array sum
 */
+
 let total = 0;
 numArrays.forEach(innerArray => {
   innerArray.forEach(n => {
